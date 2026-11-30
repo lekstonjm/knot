@@ -38,3 +38,10 @@ node tools/test-knot.mjs         # tests du moteur + vérification des niveaux
 ```
 
 three.js r170 est inclus dans `vendor/` (licence MIT, `vendor/three-LICENSE`).
+
+## Hébergement GitHub Pages
+
+Le workflow `.github/workflows/pages.yml` publie le jeu à chaque push.
+À activer une fois : **Settings → Pages → Build and deployment → Source : GitHub Actions**,
+puis relancer le workflow (onglet Actions → « Déployer sur GitHub Pages » → Run workflow).
+Le jeu est alors servi sur `https://<utilisateur>.github.io/knot/` (chemins relatifs, PWA comprise).
