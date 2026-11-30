@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <title>Dénoue</title>
+  <meta name="description" content="Puzzle : dénouez la corde en un minimum de coups.">
+  <meta name="theme-color" content="#14161f">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="stylesheet" href="styles.css">
+  <script type="importmap">
+    { "imports": { "three": "./vendor/three.module.min.js" } }
+  </script>
+</head>
+<body>
+  <canvas id="scene"></canvas>
+
+  <header id="hud" hidden>
+    <button id="btn-menu" class="icon" aria-label="Niveaux">☰</button>
+    <div class="title">
+      <div id="level-name">Niveau 1</div>
+      <div id="level-stats"><span id="moves">0</span> coup(s) · objectif <span id="par">1</span></div>
+    </div>
+    <button id="btn-reset" class="icon" aria-label="Recommencer">⟲</button>
+  </header>
+
+  <div id="hint" hidden></div>
+
+  <section id="menu" class="panel">
+    <h1>Dénoue</h1>
+    <p class="sub">Touchez un croisement pour faire passer la corde dessus ou dessous.<br>
+      Dénouez-la en un minimum de coups.</p>
+    <div id="level-grid"></div>
+  </section>
+
+  <section id="win" class="panel" hidden>
+    <h2 id="win-title">Dénoué !</h2>
+    <div id="win-stars" class="stars"></div>
+    <p id="win-text"></p>
+    <div class="row">
+      <button id="btn-retry">Rejouer</button>
+      <button id="btn-next" class="primary">Suivant →</button>
+    </div>
+  </section>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
